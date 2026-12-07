@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Priyadarshan R — Software, AI/ML & Embedded Systems Engineer</title>
+<meta name="description" content="Portfolio of Priyadarshan R, an ECE undergraduate at SSNCE Chennai working across software, AI/ML, embedded firmware and FPGA systems.">
+<meta property="og:title" content="Priyadarshan R — Software · AI/ML · Embedded · Firmware">
+<meta property="og:description" content="Engineering intelligent software and real-world systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050B08;--bg2:#0A1510;--g:#76B900;--e:#00D68F;--t:#F2F5F2;--t2:#A0ADA4;--line:rgba(118,185,0,.16);--glass:rgba(10,21,16,.62);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#050B08;--bg2:#0A1510;--t:#F2F5F2;--t2:#A0ADA4}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--t);font:400 16px/1.65 'Space Grotesk',system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit;text-decoration:none}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:110px 0;position:relative}
+.eyebrow{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--g);margin-bottom:14px;display:block}
+h2{font-size:clamp(30px,4.5vw,46px);line-height:1.12;letter-spacing:-.02em;font-weight:600;margin-bottom:44px;max-width:720px}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(ellipse at 50% 0,#0A1510,var(--bg) 70%)}
+.aurora i{position:absolute;border-radius:50%;filter:blur(110px);opacity:.34;animation:drift 22s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:60vw;height:50vh;left:-12vw;top:-10vh;background:#76B900;opacity:.22}
+.aurora i:nth-child(2){width:55vw;height:55vh;right:-14vw;top:12vh;background:#00D68F;opacity:.2;animation-delay:-8s}
+.aurora i:nth-child(3){width:50vw;height:40vh;left:20vw;bottom:-18vh;background:#0b6b4a;opacity:.4;animation-delay:-14s}
+@keyframes drift{to{transform:translate3d(8vw,6vh,0) scale(1.15)}}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;background:rgba(5,11,8,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;letter-spacing:.04em}.logo b{color:var(--g)}
+nav ul{display:flex;gap:30px;list-style:none;padding:0}
+nav ul a{font-size:14px;color:var(--t2);transition:color .2s}
+nav ul a:hover,nav ul a.on{color:var(--g)}
+#mb{display:none;background:none;border:1px solid var(--line);color:var(--t);border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer}
+#hero{min-height:100vh;display:flex;align-items:center;padding-top:110px}
+.hero-grid{display:grid;grid-template-columns:1fr;max-width:760px}
+.name{font:500 14px 'JetBrains Mono',monospace;letter-spacing:.22em;color:var(--e);margin-bottom:22px}
+h1{font-size:clamp(38px,6vw,72px);line-height:1.04;letter-spacing:-.03em;font-weight:700}
+h1 span{background:linear-gradient(100deg,var(--g),var(--e));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--t2);max-width:560px;margin:26px 0 34px;font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.btn{padding:12px 22px;border-radius:10px;font-weight:500;font-size:15px;border:1px solid var(--line);transition:.25s;display:inline-block;color:var(--t)}
+.btn.p{background:var(--g);color:#06100a;border-color:var(--g)}
+.btn:hover{transform:translateY(-2px);border-color:var(--g)}
+.btn.p:hover{background:#8bd400}
+.soc{display:flex;gap:22px;font:500 13px 'JetBrains Mono',monospace}
+.soc a{color:var(--t2);border-bottom:1px solid transparent;transition:.2s}
+.soc a:hover{color:var(--g);border-color:var(--g)}
+.art{width:100%;max-width:440px;justify-self:end}
+.art .ln{stroke-dasharray:6 8;animation:flow 14s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-140}}
+.art .nd{animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:.3s}
+.glass:hover{border-color:rgba(118,185,0,.5);transform:translateY(-3px)}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+.about p{color:var(--t2);margin-bottom:16px}
+.focus{display:grid;gap:10px;align-content:start}
+.focus div{padding:14px 18px;font-size:15px}
+.focus small{display:block;color:var(--t2);font-size:13px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sk{padding:24px}.sk.w{grid-column:span 2}
+.sk h3{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{font-size:13px;padding:4px 11px;border:1px solid var(--line);border-radius:999px;color:var(--t2);transition:.2s}
+.tags span:hover{color:var(--t);border-color:var(--e);background:rgba(0,214,143,.08)}
+.projects{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.pj{padding:28px;grid-column:span 3;display:flex;flex-direction:column;gap:12px}
+.pj.big{grid-column:span 6;display:grid;grid-template-columns:1.1fr 1fr;gap:12px 40px;background:linear-gradient(135deg,rgba(118,185,0,.1),var(--glass) 55%)}
+.pj.third{grid-column:span 2}
+.pj .no{font:500 12px 'JetBrains Mono',monospace;color:var(--g)}
+.pj h3{font-size:21px;line-height:1.25;letter-spacing:-.01em;font-weight:600}
+.pj.big h3{font-size:28px}
+.pj p{color:var(--t2);font-size:15px}
+.pj b{color:var(--t);font-weight:500}
+.pj .bd{display:flex;flex-direction:column;gap:12px}
+.st{align-self:flex-start;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:999px;border:1px solid var(--e);color:var(--e)}
+.pj .tags{margin-top:auto}
+.pj .tags span{font:400 12px 'JetBrains Mono',monospace}
+.note{font-size:13px;color:var(--t2);border-left:2px solid var(--g);padding-left:12px}
+.exp{padding:36px;display:grid;grid-template-columns:240px 1fr;gap:36px}
+.exp .m{color:var(--t2);font-size:14px}.exp .m strong{display:block;color:var(--t);font-size:18px;margin-bottom:6px}
+.exp ul{padding-left:18px;color:var(--t2);margin-top:14px}.exp li{margin-bottom:6px}
+.edu{margin-top:18px;padding:28px 36px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.edu em{font-style:normal;color:var(--g);font-family:'JetBrains Mono',monospace}
+.code{padding:48px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.num{font-size:clamp(48px,8vw,92px);font-weight:700;line-height:1;letter-spacing:-.03em;background:linear-gradient(100deg,var(--g),var(--e));-webkit-background-clip:text;background-clip:text;color:transparent}
+.code p{color:var(--t2);margin-top:10px}
+.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:70px}
+.cert{padding:18px;font-size:14px}.cert small{display:block;color:var(--g);font:500 11px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
+.ct{text-align:center}.ct h2{margin:0 auto 18px}
+.ct .lead{margin:0 auto 34px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;max-width:880px;margin:0 auto}
+.links a{padding:18px;text-align:left}.links small{display:block;color:var(--g);font:500 11px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.links span{word-break:break-all;font-size:14px}
+footer{padding:28px 0 36px;border-top:1px solid var(--line);color:var(--t2);font-size:13px;text-align:center}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--e);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+@media (max-width:860px){
+ nav ul{position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:rgba(5,11,8,.97);border-bottom:1px solid var(--line);display:none}
+ nav ul.o{display:flex}nav ul a{display:block;padding:14px 24px}#mb{display:block}
+ .hero-grid,.about,.exp,.pj.big{grid-template-columns:1fr}
+ .art{max-width:300px;justify-self:center;order:-1}
+ .skills{grid-template-columns:1fr}.sk.w{grid-column:auto}
+ .pj,.pj.third,.pj.big{grid-column:span 6}
+ .certs{grid-template-columns:1fr 1fr}.code{padding:30px}section{padding:80px 0}
+}
+</style>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<nav aria-label="Primary"><div class="wrap">
+<a class="logo" href="#home">PRIYADARSHAN<b> R</b></a>
+<button id="mb" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#coding">Coding</a></li><li><a href="#contact">Contact</a></li>
+</ul></div></nav>
+
+<main>
+<section id="home" style="padding-bottom:60px"><div class="wrap hero-grid">
+<div>
+<h1>Priyadarshan <span>R</span></h1>
+<p class="name" style="margin:20px 0 0">Software | AI/ML | Embedded Systems | Firmware Engineering</p>
+<p class="lead">An Electronics and Communication Engineering undergraduate exploring the intersection of software engineering, artificial intelligence, embedded systems, and intelligent hardware.</p>
+<div class="btns">
+<a class="btn p" href="#projects">Explore My Work</a>
+<a class="btn" href="mailto:priyadarshanramanathan@gmail.com?subject=Resume%20request%20-%20Priyadarshan%20R">Download Resume</a>
+<a class="btn" href="#contact">Contact Me</a>
+</div>
+<div class="soc"><a href="https://github.com/Priyadarshan-cpu" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/priyadarshan-ramanathan-76b9a5305/" target="_blank" rel="noopener">LinkedIn</a><a href="https://leetcode.com/u/darsh_45/" target="_blank" rel="noopener">LeetCode</a></div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<span class="eyebrow rv">01 — About</span>
+<h2 class="rv">Solving practical problems across software and hardware.</h2>
+<div class="about rv">
+<div>
+<p>I’m a final-year Electronics and Communication Engineering student at SSNCE, Chennai, drawn to problems where software meets the physical world. My work moves between backend services, machine learning pipelines, and firmware that runs directly on microcontrollers.</p>
+<p>Recently I’ve built a bare-metal task scheduler on STM32, an IoT driver-behaviour monitor, explainable fraud-detection models, and RAG and quantitative-finance tools. I’m currently designing an FPGA accelerator for a trading strategy, and I spent a summer internship at ONGC validating PostgreSQL replication across Windows and Linux.</p>
+<p>I like understanding systems end to end, from the register to the dashboard.</p>
+</div>
+<div class="focus">
+<div class="glass">Backend &amp; databases<small>FastAPI, PostgreSQL replication</small></div>
+<div class="glass">AI / ML<small>Ensembles, explainability, RAG</small></div>
+<div class="glass">Embedded &amp; firmware<small>STM32, ESP32, scheduling</small></div>
+<div class="glass">FPGA, IoT &amp; finance<small>Verilog, sensors, risk analytics</small></div>
+</div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<span class="eyebrow rv">02 — Skills</span>
+<h2 class="rv">Technical toolkit.</h2>
+<div class="skills rv">
+<div class="glass sk"><h3>Languages</h3><div class="tags"><span>C (Embedded C)</span><span>C++</span><span>Python</span></div></div>
+<div class="glass sk"><h3>Core CS</h3><div class="tags"><span>Data Structures &amp; Algorithms</span><span>Operating Systems</span><span>DBMS</span></div></div>
+<div class="glass sk"><h3>Backend</h3><div class="tags"><span>FastAPI</span><span>REST APIs</span></div></div>
+<div class="glass sk w"><h3>Embedded &amp; Firmware</h3><div class="tags"><span>STM32F4 (Cortex-M4)</span><span>ESP32</span><span>FPGA (Artix-7)</span><span>Verilog</span><span>GPIO</span><span>PWM</span><span>ADC</span><span>UART</span><span>SPI</span><span>I2C</span><span>DMA</span><span>ISR Handling</span><span>Bare-metal</span><span>Bootloader Design</span><span>Preemptive Scheduling</span><span>Context Switching</span></div></div>
+<div class="glass sk"><h3>Tools &amp; Platforms</h3><div class="tags"><span>STM32CubeIDE</span><span>Vivado</span><span>MATLAB</span><span>KiCad</span><span>GDB</span><span>Git</span><span>Docker</span><span>PostgreSQL</span><span>MySQL</span><span>Power BI</span></div></div>
+<div class="glass sk w" style="grid-column:span 3"><h3>AI &amp; Machine Learning</h3><div class="tags"><span>Scikit-learn</span><span>PyTorch</span><span>XGBoost</span><span>LightGBM</span><span>CatBoost</span><span>SHAP</span><span>Feature Engineering</span><span>Ensemble Learning</span><span>RAG</span><span>LangChain</span><span>LLM Fundamentals</span><span>AI Evaluation</span><span>MLflow</span><span>Ollama</span></div></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<span class="eyebrow rv">03 — Projects</span>
+<h2 class="rv">Selected work across firmware, ML and systems.</h2>
+<div class="projects">
+
+<article class="glass pj big rv">
+<div class="bd"><span class="no">01 / FIRMWARE</span>
+<h3>STM32 Bare-Metal Real-Time Task Scheduler</h3>
+<p>Preemptive scheduler on STM32F4 using SysTick and PendSV context switching, giving RTOS-like multitasking without an operating system.</p>
+<div class="tags"><span>C</span><span>ARM Cortex-M4</span><span>STM32F4</span><span>SysTick</span><span>PendSV</span></div></div>
+<div class="bd">
+<p><b>Problem.</b> Run several time-critical tasks predictably on a microcontroller with no OS, while keeping safety behaviour deterministic.</p>
+<p><b>Implementation.</b> Priority-based scheduling, independent task stacks and Task Control Blocks, real-time deadline monitoring, motor control with PWM, sensor interfacing, interrupt-driven safety shutdown and UART diagnostics.</p></div>
+</article>
+
+<article class="glass pj rv">
+<span class="no">02 / IOT + ML</span>
+<h3>Driver Telematics Behaviour Monitor</h3>
+<p><b>Problem.</b> Identify unsafe driving from raw motion and location data.</p>
+<p><b>Implementation.</b> ESP32 with MPU6050 and NEO-6M GPS collects acceleration and speed; a FastAPI backend stores the data; an ML model classifies normal driving, harsh acceleration and harsh braking, shown on a real-time dashboard.</p>
+<div class="tags"><span>ESP32</span><span>MPU6050</span><span>GPS</span><span>FastAPI</span><span>Python</span><span>ML</span></div>
+</article>
+
+<article class="glass pj rv">
+<span class="st">Ongoing</span><span class="no">03 / FPGA</span>
+<h3>High-Frequency Trading Acceleration on FPGA</h3>
+<p><b>Problem.</b> Software trading logic has variable latency; a hardware pipeline can make signal generation deterministic.</p>
+<p><b>Implementation.</b> Verilog design for a mean-reversion strategy: rolling-average calculation and threshold-based entry and exit signals, exploiting hardware parallelism.</p>
+<p class="note">In development. No benchmark or latency results claimed yet.</p>
+<div class="tags"><span>Verilog</span><span>Nexys Artix-7</span><span>Vivado</span></div>
+</article>
+
+<article class="glass pj third rv">
+<span class="no">04 / ML</span>
+<h3>Financial Fraud Detection (Ensemble ML)</h3>
+<p><b>Problem.</b> Catch rare fraudulent transactions and explain why they were flagged.</p>
+<p><b>Implementation.</b> Preprocessing, feature engineering and class-imbalance handling feed an XGBoost, LightGBM and CatBoost ensemble; SHAP ranks the features driving predictions.</p>
+<div class="tags"><span>Python</span><span>XGBoost</span><span>LightGBM</span><span>CatBoost</span><span>SHAP</span></div>
+</article>
+
+<article class="glass pj third rv">
+<span class="no">05 / AI ENGINEERING</span>
+<h3>RegIntel — Regulatory Impact &amp; Compliance Engine</h3>
+<p><b>Problem.</b> Mapping new regulations onto internal policies is slow and manual.</p>
+<p><b>Implementation.</b> A dual-document RAG engine retrieves and compares requirements with policies via ChromaDB, cites page-level evidence, detects gaps, prioritises risk and recommends remediation in an executive Streamlit dashboard.</p>
+<div class="tags"><span>RAG</span><span>ChromaDB</span><span>Sentence Transformers</span><span>Ollama</span><span>Gemma 3</span><span>Streamlit</span></div>
+</article>
+
+<article class="glass pj third rv">
+<span class="no">06 / QUANT</span>
+<h3>QuantAlloc — Monte Carlo Portfolio &amp; Risk Engine</h3>
+<p><b>Problem.</b> Allocate capital with an explicit view of downside risk.</p>
+<p><b>Implementation.</b> Simulates 5,000 correlated scenarios (Cholesky), forecasts volatility with GARCH, optimises with SciPy and computes Sharpe, VaR and CVaR.</p>
+<p class="note">All numbers come from mathematical models. The local LLM (Ollama) only writes commentary on them and is not a source of calculations.</p>
+<div class="tags"><span>Python</span><span>SciPy</span><span>GARCH</span><span>Monte Carlo</span><span>Ollama</span></div>
+</article>
+</div>
+<p class="rv" style="margin-top:22px;color:var(--t2);font-size:14px">More code on <a href="https://github.com/Priyadarshan-cpu" target="_blank" rel="noopener" style="color:var(--g)">GitHub →</a></p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<span class="eyebrow rv">04 — Experience &amp; Education</span>
+<h2 class="rv">Where I’ve worked and studied.</h2>
+<div class="glass exp rv">
+<div class="m"><strong>ONGC</strong>Oil and Natural Gas Corporation<br>Software Intern<br>Chennai, India<br><span class="mono">May 2026 – Jun 2026</span></div>
+<div><p style="color:var(--t2)">Worked with the software department to design and validate a real-time, fault-tolerant PostgreSQL logical replication system.</p>
+<ul><li>Built a publisher–subscriber architecture using publications and replication slots.</li><li>Replicated across platforms: Windows primary server to Fedora Linux replica.</li><li>Validated data consistency, monitored replication and troubleshot issues.</li></ul></div>
+</div>
+<div class="glass edu rv"><div><strong>Sri Sivasubramaniya Nadar College of Engineering</strong><br><span style="color:var(--t2)">B.E. Electronics and Communication Engineering · Chennai</span></div><div style="text-align:right"><em>2023 – 2027</em><br><span style="color:var(--t2)">CGPA 8.34/10 (through 6th semester)</span></div></div>
+</div></section>
+
+<section id="coding"><div class="wrap">
+<span class="eyebrow rv">05 — Coding &amp; Certifications</span>
+<div class="glass code rv">
+<div><div class="num">300+</div><p class="mono" style="font-size:14px;letter-spacing:.12em">PROBLEMS SOLVED · LEETCODE</p><p>Username: darsh_45</p></div>
+<a class="btn p" href="https://leetcode.com/u/darsh_45/" target="_blank" rel="noopener">View LeetCode Profile</a>
+</div>
+<div class="certs rv">
+<div class="glass cert">SQL Intermediate<small>HackerRank</small></div>
+<div class="glass cert">Prompt Engineering<small>AWS</small></div>
+<div class="glass cert">Introduction to LLMs<small>Google</small></div>
+<div class="glass cert">AI for Everyone<small>DeepLearning.AI</small></div>
+</div>
+</div></section>
+
+<section id="contact" class="ct"><div class="wrap">
+<span class="eyebrow rv">06 — Contact</span>
+<h2 class="rv">Let’s Build Something Meaningful.</h2>
+<p class="lead rv">Open to internships and engineering opportunities across software, AI and embedded systems.</p>
+<div class="links rv">
+<a class="glass" href="mailto:priyadarshanramanathan@gmail.com"><small>Email</small><span>priyadarshanramanathan@gmail.com</span></a>
+<a class="glass" href="tel:+918072368634"><small>Phone</small><span>+91 8072368634</span></a>
+<a class="glass" href="https://www.linkedin.com/in/priyadarshan-ramanathan-76b9a5305/" target="_blank" rel="noopener"><small>LinkedIn</small><span>priyadarshan-ramanathan</span></a>
+<a class="glass" href="https://github.com/Priyadarshan-cpu" target="_blank" rel="noopener"><small>GitHub</small><span>Priyadarshan-cpu</span></a>
+<a class="glass" href="https://leetcode.com/u/darsh_45/" target="_blank" rel="noopener"><small>LeetCode</small><span>darsh_45</span></a>
+</div>
+</div></section>
+</main>
+<footer>© 2026 Priyadarshan R · Chennai, India</footer>
+
+<script>
+(function(){
+var mb=document.getElementById('mb'),menu=document.getElementById('menu');
+mb.addEventListener('click',function(){var o=menu.classList.toggle('o');mb.setAttribute('aria-expanded',o)});
+menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('o');mb.setAttribute('aria-expanded',false)}});
+var els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
+ els.forEach(function(e){io.observe(e)});
+}else{els.forEach(function(e){e.classList.add('in')})}
+var links=document.querySelectorAll('#menu a'),secs=[].map.call(links,function(a){return document.querySelector(a.getAttribute('href'))});
+if('IntersectionObserver' in window){
+ var so=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+x.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+ secs.forEach(function(s){if(s)so.observe(s)});
+}
+})();
+</script>
+</body>
+</html>
